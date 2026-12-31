@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "pack_format": 48,
+    "description": "Cobblemon - Generation 1 Only"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "^cobblemon$",
+        "path": "^spawn_pool_world/"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+The datapack filter to make only gen 1 pokemon show for cobblemon
